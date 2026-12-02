@@ -17,4 +17,4 @@ values = list(dict.values())
 pairs = list(zip(keys, values))
 pairs.sort(reverse=True, key=lambda t: t[1])
 
-print(pairs[-1][0] * pairs[-2][0] * pairs[-3][0])
+print(pairs[0][0] * pairs[1][0] * pairs[2][0])
